@@ -1,0 +1,17 @@
+
+<h2>Expediente</h2>
+<p>Nombre: {{p[1]}}</p>
+<p>TMB: {{tmb}}</p>
+<p>GET: {{get}}</p>
+<p>Proteína: {{protein}}</p>
+<p>Grasas: {{fat}}</p>
+<p>Carbs: {{carbs}}</p>
+
+<h3>Dieta sugerida</h3>
+<ul>
+{% for k,v in diet.items() %}
+<li><b>{{k}}</b>: {{v}}</li>
+{% endfor %}
+</ul>
+
+<a href="/">Volver</a>

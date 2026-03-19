@@ -1,0 +1,8 @@
+
+<h1>NutriSystem PRO+</h1>
+<a href="/add">Nuevo paciente</a>
+<ul>
+{% for p in patients %}
+<li>{{p[1]}} - <a href="/patient/{{p[0]}}">Ver expediente</a></li>
+{% endfor %}
+</ul>
